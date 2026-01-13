@@ -12,7 +12,7 @@ and recreating 3D game-rendering logic entirely in Scratch, for the sole sake of
 
 I’ve also dabbled in multiplayer debates disguised as board games,
 ergonomic Pokémon references,
-and gag gifts that somehow escaped the meme and became physical products.
+and gag gifts that became physical products.
 
 I like building things that are equal parts fun and functional.
 If it can be coded, printed, soldered, or rendered I’ll probably try it.
