@@ -1,5 +1,5 @@
 # Camden Kyle Montgomery (Guevara)
-**`Maker (Software Developer / Electronics Hobbyist / 3D Modeller / Graphic Design Enthusiest)`**
+**`Maker (Software Developer / Electronics Hobbyist / 3D Modeler / Graphic Design Enthusiest)`**
 
 
 I’m an originally self-taught programmer turned Computer Science graduate from Florida International University, with hands-on internship experience that reminded me how much I enjoy turning ideas into real, working products.
